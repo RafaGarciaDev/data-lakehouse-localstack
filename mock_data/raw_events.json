@@ -1,0 +1,11 @@
+{
+  "events": [
+    {"id": "E001", "category": "electronics", "value": "1500.00", "region": "sp", "event_date": "2026-03-01"},
+    {"id": "E002", "category": "clothing", "value": "250.00", "region": "rj", "event_date": "2026-03-01"},
+    {"id": "E003", "category": "electronics", "value": "899.90", "region": "sp", "event_date": "2026-03-01"},
+    {"id": "", "category": "food", "value": null, "region": "mg", "event_date": "2026-03-01"},
+    {"id": "E005", "category": "electronics", "value": "3200.00", "region": "rj", "event_date": "2026-03-01"},
+    {"id": "E006", "category": "clothing", "value": "180.00", "region": "sp", "event_date": "2026-03-01"},
+    {"id": "E007", "category": "food", "value": "45.00", "region": "sp", "event_date": "2026-03-01"}
+  ]
+}
